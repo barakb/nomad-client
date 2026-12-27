@@ -14,7 +14,7 @@ val httpClientVersion = "5.3.1"
 
 plugins {
     kotlin("jvm") version "1.6.10"
-    id("org.jetbrains.dokka") version "1.9.10"
+    id("org.jetbrains.dokka") version "2.3.1"
     application
     id("com.adarshr.test-logger") version "4.0.0"
     `maven-publish`
